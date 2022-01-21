@@ -26,8 +26,8 @@ Install WxWidgets in Ubuntu 20.04 focal
 Reference : https://docs.codelite.org/wxWidgets/repo315/
 
 
-Compile wxwidgets_tutorial
---------------------------
+Compile wxwidgets_tutorial in Windows
+-------------------------------------
 
 - Use cmake-gui.
 - Configure with x64 unless you want WIN32.
@@ -36,5 +36,6 @@ Compile wxwidgets_tutorial
 - Configure again with your changed variables and Generate.
 - Openup wxwidgets-tutorial.sln under the build directory.
 - Admin privilege is not needed.
+- Change Console to Windows from the property of the main project's - tutorial - Linker > System > Sub System
 - Compile ALL_BUILD and PACKAGE.
 - Launching app from the visual studio fails because the wxWidgets DLL path is not add the the environment variable PATH. Instead you can test from _CPack_Packages/win64/NSIS/tutorial-0.1.1-win64/bin
