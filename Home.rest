@@ -23,5 +23,7 @@ Install WxWidgets in Ubuntu 20.04 focal
  sudo apt install libwxgtk-media3.1unofficial-dev libwxgtk-webview3.1-0-unofficial libwxgtk-webview3.1unofficial-dev libwxgtk-webview3.1-0-unofficial-dbg libwxbase3.1-0-unofficial-dbg
  sudo apt install libwxgtk3.1-0-unofficial-dbg libwxgtk-media3.1-0-unofficial-dbg wx3.1-i18n wx3.1-examples
 
+Reference : https://docs.codelite.org/wxWidgets/repo315/
+
 
 
