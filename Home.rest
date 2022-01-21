@@ -8,7 +8,7 @@
 - Launch Visual Studio with admin privilege.
 - Openup wxWidgets.sln under the build directory.
 - Compile ALL_BUILD and INSTALL for both Debug and Release.
-- Finally set environment variable $(wxwin) to CMAKE_INSTALL_PREFIX where the wxWidgets are installed.(ex. C:\\wx-3.1.5) This veriable wouldn't needed if you installed this library under Program Files directory. But you didn't and you need this variable to be set.
+- Finally set environment variable $(wxwin) to CMAKE_INSTALL_PREFIX where the wxWidgets are installed.(ex. C:\\wx-3.1.5) This veriable wouldn't needed if you installed this library under Program Files directory. But you didn't and you need this variable to be set. find_package() of cmake use this variable to find wxWidgets from you Windows.
 
 
 == Install WxWidgets in Ubuntu 20.04 focal ==
