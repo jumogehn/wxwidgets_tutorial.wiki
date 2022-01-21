@@ -39,3 +39,15 @@ Compile wxwidgets_tutorial in Windows
 - Change Console to Windows from the property of the main project's - tutorial - Linker > System > Sub System
 - Compile ALL_BUILD and PACKAGE.
 - Launching app from the visual studio fails because the wxWidgets DLL path is not add the the environment variable PATH. Instead you can test from _CPack_Packages/win64/NSIS/tutorial-0.1.1-win64/bin
+
+
+
+
+https://decovar.dev/blog/2021/09/23/cmake-cpack-package-deb-apt/
+
+https://karthikkalyanaraman.medium.com/creating-debian-packages-cmake-e519a0186e87
+
+https://m.blog.naver.com/PostView.naver?isHttpsRedirect=true&blogId=likeafree&logNo=221475154955
+
+https://booiljung.github.io/technical_articles/c_language/simple_cmake_introduction.html
+
