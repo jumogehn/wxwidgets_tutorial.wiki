@@ -2,10 +2,10 @@ Install WxWidgets in Windows
 ----------------------------
 
 - Use cmake-gui.
+- Configure with x64 unless you want WIN32.
 - Set CMAKE_INSTALL_PREFIX other place than Program Files directory. Space in a directory name makes unix style tools(gvim and friends) foolish.
 - Set wxBUILD_SAMPLES 'ALL' to see sample wxwidgets' apps.
 - Set wxBUILD_VENDOR any string you want. I've set it to "happynhealthy".
-- Configure with x64 unless you want WIN32.
 - Launch Visual Studio with admin privilege.
 - Openup wxWidgets.sln under the build directory.
 - Compile ALL_BUILD and INSTALL for both Debug and Release.
@@ -26,4 +26,15 @@ Install WxWidgets in Ubuntu 20.04 focal
 Reference : https://docs.codelite.org/wxWidgets/repo315/
 
 
+Compile wxwidgets_tutorial
+--------------------------
 
+- Use cmake-gui.
+- Configure with x64 unless you want WIN32.
+- Check wxWidgets_LIB_DIR(C:/wx-3.1.5/lib/vc_x64_dll), wxWidgets_ROOT_DIR(C:/wx-3.1.5) are set correctly.
+- Set CMAKE_BUILD_TYPE to either Debug or Release.
+- Configure again with your changed variables and Generate.
+- Openup wxwidgets-tutorial.sln under the build directory.
+- Admin privilege is not needed.
+- Compile ALL_BUILD and PACKAGE.
+- Launching app from the visual studio fails because the wxWidgets DLL path is not add the the environment variable PATH. Instead you can test from _CPack_Packages/win64/NSIS/tutorial-0.1.1-win64/bin
