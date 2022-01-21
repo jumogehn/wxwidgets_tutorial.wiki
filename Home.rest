@@ -1,7 +1,7 @@
 == Install WxWidgets in Windows ==
 
 - Use cmake-gui.
-- Set CMAKE_INSTALL_PREFIX other place than Program Files directory. Space in a directory name makes unix style tools foolish.
+- Set CMAKE_INSTALL_PREFIX other place than Program Files directory. Space in a directory name makes unix style tools(gvim and friends) foolish.
 - Set wxBUILD_SAMPLES 'ALL' to see sample wxwidgets' apps.
 - Set wxBUILD_VENDOR any string you want. I've set it to "happynhealthy".
 - Configure with x64 unless you want WIN32.
