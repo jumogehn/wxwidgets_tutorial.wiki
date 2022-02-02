@@ -16,8 +16,26 @@ Install WxWidgets in Ubuntu 20.04 focal
 ---------------------------------------
 ::
 
+ sudo apt update
  sudo apt-key adv --fetch-keys https://repos.codelite.org/CodeLite.asc
+
+Under amd64 architecture
+::
+
  sudo apt-add-repository 'deb [arch=amd64] https://repos.codelite.org/wx3.1.5/ubuntu/ focal universe'
+
+Under intel architecture??
+::
+
+ sudo apt-add-repository 'deb https://repos.codelite.org/wx3.1.5/ubuntu/ focal universe'
+
+You can check the architecture of your system with
+::
+
+ dpkg --print-architecture
+
+::
+
  sudo apt update
  sudo apt install libwxbase3.1-0-unofficial libwxbase3.1unofficial-dev libwxgtk3.1-0-unofficial libwxgtk3.1unofficial-dev wx3.1-headers wx-common libwxgtk-media3.1-0-unofficial
  sudo apt install libwxgtk-media3.1unofficial-dev libwxgtk-webview3.1-0-unofficial libwxgtk-webview3.1unofficial-dev libwxgtk-webview3.1-0-unofficial-dbg libwxbase3.1-0-unofficial-dbg
