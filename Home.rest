@@ -19,6 +19,7 @@ Install WxWidgets in Ubuntu 20.04 focal
  sudo apt update
  sudo apt install gnupg gnupg2 gnupg1
  sudo apt-key adv --fetch-keys https://repos.codelite.org/CodeLite.asc
+ sudo apt install software-properties-common  << 지역과 도시 선택!
 
 Under amd64 architecture
 ::
