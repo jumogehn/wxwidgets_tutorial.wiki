@@ -65,14 +65,14 @@ Compile wxwidgets_tutorial in Ubuntu/Linux
 - Configure again with your changed variables and Generate.
 - cd build directory and make whatever targets you want.
 
-Your/tutorial docker image can be built if you have an account in dockerhub.com
+(Your)/tutorial docker image can be built (if you have an account in dockerhub.com)
 ::
 
  # cd /build
  # make package
  # cp tutorialpkg-0.1.1-Linux.deb ../src
  # cd ../src
- # docker build -t my/tutorial:0.1 .
+ # docker build -t (my)/tutorial:0.1 .
 
 
 Compile wxwidgets_tutorial in Windows
