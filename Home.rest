@@ -56,22 +56,23 @@ You can check the architecture of your system with
 
 Reference : https://docs.codelite.org/wxWidgets/repo315/
 
+
+Compile wxwidgets_tutorial in Ubuntu/Linux
+------------------------------------------
+
+- Use cmake-gui.
+- Set CMAKE_BUILD_TYPE to either Debug or Release.
+- Configure again with your changed variables and Generate.
+- cd build directory and make whatever targets you want.
+
 Your/tutorial docker image can be built if you have an account in dockerhub.com
 ::
 
  # cd /build
+ # make package
  # cp tutorialpkg-0.1.1-Linux.deb ../src
  # cd ../src
  # docker build -t my/tutorial:0.1 .
-
-Your/tutorial can be built if you DO NOT have an account in dockerhub.com
-::
-
- # cd /build
- # cp tutorialpkg-0.1.1-Linux.deb ../src
- # cd ../src
- # docker build -t tutorial:0.1 .
-
 
 
 Compile wxwidgets_tutorial in Windows
