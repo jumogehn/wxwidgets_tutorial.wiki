@@ -8,17 +8,6 @@ Anyone can test dockerhub.com image jumogehn/tutorial like this on Ubuntu/Linux 
  # XSOCK=/tmp/.X11-unix
  # docker run -v $XSOCK:$XSOCK jumogehn/tutorial:0.1
 
-Your/tutorial can be built if you have an account in dockerhub.com
-::
-
- # docker build -t my/tutorial:0.1 .
-
-Your/tutorial can be built if you DO NOT have an account in dockerhub.com
-::
-
- # docker build -t tutorial:0.1 .
-
-
 
 Install WxWidgets in Windows
 ----------------------------
@@ -66,6 +55,23 @@ You can check the architecture of your system with
  sudo apt install libwxgtk3.1-0-unofficial-dbg libwxgtk-media3.1-0-unofficial-dbg wx3.1-i18n wx3.1-examples
 
 Reference : https://docs.codelite.org/wxWidgets/repo315/
+
+Your/tutorial docker image can be built if you have an account in dockerhub.com
+::
+
+ # cd /build
+ # cp tutorialpkg-0.1.1-Linux.deb ../src
+ # cd ../src
+ # docker build -t my/tutorial:0.1 .
+
+Your/tutorial can be built if you DO NOT have an account in dockerhub.com
+::
+
+ # cd /build
+ # cp tutorialpkg-0.1.1-Linux.deb ../src
+ # cd ../src
+ # docker build -t tutorial:0.1 .
+
 
 
 Compile wxwidgets_tutorial in Windows
