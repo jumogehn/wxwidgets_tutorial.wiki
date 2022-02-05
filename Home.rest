@@ -8,6 +8,7 @@ Anyone can test dockerhub.com image jumogehn/tutorial like this on Ubuntu/Linux 
  # XSOCK=/tmp/.X11-unix
  # docker run -v $XSOCK:$XSOCK jumogehn/tutorial:0.1
 
+Reference : https://hub.docker.com/repository/docker/jumogehn/tutorial
 
 Install WxWidgets in Windows
 ----------------------------
