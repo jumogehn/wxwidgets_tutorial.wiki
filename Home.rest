@@ -33,20 +33,21 @@ Install WxWidgets in Ubuntu 20.04 focal
  sudo apt-key adv --fetch-keys https://repos.codelite.org/CodeLite.asc
  sudo apt install software-properties-common  << 지역과 도시 선택!
 
+Check the architecture of your system with
+::
+
+ dpkg --print-architecture
+
 Under amd64 architecture
 ::
 
  sudo apt-add-repository 'deb [arch=amd64] https://repos.codelite.org/wx3.1.5/ubuntu/ focal universe'
 
-Under intel architecture??
+Under intel architecture?? Really??
 ::
 
  sudo apt-add-repository 'deb https://repos.codelite.org/wx3.1.5/ubuntu/ focal universe'
 
-You can check the architecture of your system with
-::
-
- dpkg --print-architecture
 
 ::
 
